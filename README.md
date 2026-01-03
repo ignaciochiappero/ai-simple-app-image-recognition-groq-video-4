@@ -1,6 +1,6 @@
 FACILITO!!
 
-CLONAMOS CON git clone https://github.com/ignaciochiappero/ai-simple-app-groq-video-2.git
+CLONAMOS CON git clone https://github.com/ignaciochiappero/ai-simple-app-image-recognition-groq-video-4
 
 VAMOS A CORRER: pnpm install
 
